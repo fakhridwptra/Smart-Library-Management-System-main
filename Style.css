@@ -1,0 +1,115 @@
+/* Reset dan gaya dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header, footer {
+  background-color: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+header h1 {
+  font-size: 1.8rem;
+}
+
+main {
+  flex: 1;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+h2 {
+  margin-bottom: 1rem;
+  color: #2563eb;
+}
+
+.form-section, .list-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+form input {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+form button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Book list styling */
+#book-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.book-item {
+  background: #f3f4f6;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.book-info {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.book-actions button {
+  margin-left: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.edit-btn {
+  background-color: #f59e0b;
+  color: white;
+}
+.delete-btn {
+  background-color: #dc2626;
+  color: white;
+}
+.edit-btn:hover { background-color: #d97706; }
+.delete-btn:hover { background-color: #b91c1c; }
+
+#loading {
+  color: #6b7280;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
